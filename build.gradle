@@ -125,8 +125,11 @@ tasks.register('bundleReactForTest', NpmTask) {
     environment = ['FORCE_COLOR': 'true']
 }
 
-test {
+tasks.withType(Test).configureEach {
     dependsOn bundleReactForTest
+}
+
+test {
     useJUnitPlatform {
     }
 }
