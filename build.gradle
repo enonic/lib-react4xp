@@ -6,6 +6,10 @@ plugins {
     alias(libs.plugins.node.gradle)
 }
 
+xp {
+    scriptEngines = ['Nashorn', 'GraalJS']
+}
+
 repositories {
     mavenLocal()
     mavenCentral()
