@@ -6,6 +6,10 @@ plugins {
     alias(libs.plugins.node.gradle)
 }
 
+xp {
+    scriptEngines = ['Nashorn', 'GraalJS']
+}
+
 repositories {
     mavenLocal()
     mavenCentral()
@@ -121,8 +125,11 @@ tasks.register('bundleReactForTest', NpmTask) {
     environment = ['FORCE_COLOR': 'true']
 }
 
-test {
+tasks.withType(Test).configureEach {
     dependsOn bundleReactForTest
+}
+
+test {
     useJUnitPlatform {
     }
 }
