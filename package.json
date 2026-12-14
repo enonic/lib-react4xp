@@ -34,7 +34,7 @@
     "@enonic/react4xp": "^7.0.0",
     "@jest/globals": "^30.5.2",
     "@jest/types": "^30.5.1",
-    "@rollup/plugin-commonjs": "^29.0.3",
+    "@rollup/plugin-commonjs": "^29.1.1",
     "@rollup/plugin-node-resolve": "^16.0.3",
     "@swc/core": "^1.16.22",
     "@types/jest": "^30.0.0",
