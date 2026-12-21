@@ -39,7 +39,7 @@
     "@swc/core": "^1.16.30",
     "@types/jest": "^30.0.0",
     "@types/react": "^19.3.3",
-    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
     "@typescript-eslint/parser": "^8.75.0",
     "bun": "^1.4.5",
     "concurrently": "^10.1.0",
