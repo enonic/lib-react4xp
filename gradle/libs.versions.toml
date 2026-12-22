@@ -4,7 +4,7 @@ junit = "6.1.3"
 mockito = "5.25.0"
 attoparser = "2.0.10.RELEASE"
 commons-pool2 = "2.13.1"
-enonic-lib-static = "3.0.0"
+enonic-lib-static = "3.1.0"
 enonic-defaults = "2.1.7"
 node-gradle = "7.1.0"
 
