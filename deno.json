@@ -1,0 +1,6 @@
+{
+  "minimumDependencyAge": {
+    "age": "P1D",
+    "exclude": ["npm:@enonic/react4xp"]
+  }
+}
