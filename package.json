@@ -31,7 +31,7 @@
     "@enonic-types/lib-portal": "^8",
     "@enonic/mock-xp": "^2.0.2",
     "@enonic/react-components": "7.1.0",
-    "@enonic/react4xp": "^7.0.0",
+    "@enonic/react4xp": "^7.1.0",
     "@jest/globals": "^30.5.2",
     "@jest/types": "^30.5.1",
     "@rollup/plugin-commonjs": "^29.1.2",
