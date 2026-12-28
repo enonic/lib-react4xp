@@ -40,7 +40,7 @@
     "@types/jest": "^30.0.0",
     "@types/react": "^19.3.4",
     "@typescript-eslint/eslint-plugin": "^8.76.0",
-    "@typescript-eslint/parser": "^8.75.0",
+    "@typescript-eslint/parser": "^8.77.0",
     "bun": "^1.5.0",
     "concurrently": "^10.1.0",
     "core-js": "3.51.0",
